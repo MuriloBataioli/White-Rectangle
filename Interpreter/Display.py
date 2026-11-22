@@ -1,6 +1,6 @@
 import flet as ft
 
-from Core.Context import state
+from White_Rectangle.Context import state
 
 class _Text():
 

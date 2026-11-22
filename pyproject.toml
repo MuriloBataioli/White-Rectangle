@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "White_Rectangle"
+version = "0.1.0"
+description = "Framework DSL declarativo baseado em Flet"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "flet>=0.20.0"
+]
+
+[tool.setuptools.packages.find]
+include = ["White_Rectangle*", "Interpreter*"]

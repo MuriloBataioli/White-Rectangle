@@ -1,5 +1,5 @@
 # Core/Comands/Get.py
-from Core.Comands.Name import name
+from White_Rectangle.Comands.Name import name
 
 class _Get:
     def __init__(self, resolved_target):

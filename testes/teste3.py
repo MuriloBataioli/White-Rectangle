@@ -1,8 +1,8 @@
 import flet as ft
-from Core.Comands.Set import set
-from Core.Comands.Open import open
-from Core.Comands.Close import close
-from Core.Comands.Start import start
+from White_Rectangle.Comands.Set import set
+from White_Rectangle.Comands.Open import open
+from White_Rectangle.Comands.Close import close
+from White_Rectangle.Comands.Start import start
 
 # Funções de navegação em cascata
 def abrir_etapa_1():

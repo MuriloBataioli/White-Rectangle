@@ -1,5 +1,5 @@
 # Core/Comands/Stop.py
-from Core.Context import state
+from White_Rectangle.Context import state
 
 class _Stop:
     def __call__(self, window_name: str):

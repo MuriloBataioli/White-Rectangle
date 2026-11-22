@@ -1,4 +1,3 @@
-# Core/Context.py
 class _EngineState:
 
     def __init__(self):

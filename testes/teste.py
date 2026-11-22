@@ -1,12 +1,12 @@
-from Core.Comands.Set import set
-from Core.Comands.Mod import mod
-from Core.Comands.Name import name
-from Core.Comands.Get import get
-from Core.Comands.Integrations import integrations
-from Core.Comands.Open import open
-from Core.Comands.Close import close
-from Core.Comands.Start import start
-from Core.Comands.Stop import stop
+from White_Rectangle.Comands.Set import set
+from White_Rectangle.Comands.Mod import mod
+from White_Rectangle.Comands.Name import name
+from White_Rectangle.Comands.Get import get
+from White_Rectangle.Comands.Integrations import integrations
+from White_Rectangle.Comands.Open import open
+from White_Rectangle.Comands.Close import close
+from White_Rectangle.Comands.Start import start
+from White_Rectangle.Comands.Stop import stop
 
 def fechar():
     stop("homem")

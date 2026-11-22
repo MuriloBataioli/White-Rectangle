@@ -1,5 +1,5 @@
 # Core/Comands/Name.py
-from Core.Context import state
+from White_Rectangle.Context import state
 
 class _NameResolver:
     def __init__(self, *args):

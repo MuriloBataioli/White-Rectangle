@@ -1,11 +1,11 @@
 import flet as ft
-from Core.Comands.Set import set
-from Core.Comands.Mod import mod
-from Core.Comands.Get import get
-from Core.Comands.Open import open
-from Core.Comands.Close import close
-from Core.Comands.Start import start
-from Core.Comands.Stop import stop
+from White_Rectangle.Comands.Set import set
+from White_Rectangle.Comands.Mod import mod
+from White_Rectangle.Comands.Get import get
+from White_Rectangle.Comands.Open import open
+from White_Rectangle.Comands.Close import close
+from White_Rectangle.Comands.Start import start
+from White_Rectangle.Comands.Stop import stop
 
 # Ação do botão na Home que abre a janela do Formulário
 def abrir_formulario():
