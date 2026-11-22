@@ -2,8 +2,8 @@
 import importlib.util
 import sys
 from pathlib import Path
-from Core.Context import state
-from Core.Comands.Name import _NameResolver
+from White_Rectangle.Context import state
+from White_Rectangle.Comands.Name import _NameResolver
 
 class _Integrations:
     def __call__(self, module_name: str):

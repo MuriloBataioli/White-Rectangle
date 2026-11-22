@@ -1,6 +1,6 @@
 # Core/Comands/Start.py
 import flet as ft
-from Core.Context import state
+from White_Rectangle.Context import state
 
 class _Start:
     def __call__(self, window_name: str, mode: str = None, **kwargs):

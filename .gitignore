@@ -3,3 +3,19 @@ Rascunhos/
 __pycache__
 
 venv
+
+White_Rectangle.egg-info
+
+# Ambiente virtual
+venv/
+.venv/
+
+# Cache e compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Saídas de build e empacotamento
+build/
+dist/
+*.egg-info/

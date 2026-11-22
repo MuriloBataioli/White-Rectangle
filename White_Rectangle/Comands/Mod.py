@@ -1,5 +1,5 @@
 # Core/Comands/Mod.py
-from Core.Comands.Name import name
+from White_Rectangle.Comands.Name import name
 
 class _Mod:
     def __call__(self, target_name, **properties):

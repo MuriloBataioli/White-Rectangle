@@ -1,5 +1,5 @@
 # Core/Comands/Close.py
-from Core.Context import state
+from White_Rectangle.Context import state
 
 class _Close:
     def __call__(self, window_name: str = None, all: bool = False):

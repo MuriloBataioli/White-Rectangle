@@ -1,5 +1,5 @@
 import flet as ft
-from Core.Context import state
+from White_Rectangle.Context import state
 
 class _Window():
     def __init__(self, name, height=600, width=400, mode="normal"):
