@@ -1,20 +1,14 @@
 import flet as ft
+from Interpreter.Layout import resolve_target, attach_widget
 
-from White_Rectangle.Context import state
 
 class _Text():
 
-    def __init__(self, name: str, content: str, size: int=16, **Kwargs):
+    def __init__(self, name: str, content: str, size: int = 16, locate: str | None = None, **Kwargs):
         self.name = name
-
+        self.locate = locate
+        Kwargs.pop("locate", None)
         self.widget = ft.Text(value=content, size=size, **Kwargs)
 
-        # Se houver um bloco 'with' aberto, injeta o widget nele automaticamente
-        if state.pilha:
-
-            windown = state.pilha[-1]
-
-            if self.name:
-                windown.elements[self.name] = self.widget
-
-            windown.controles.append(self.widget)
+        target = resolve_target(locate)
+        attach_widget(target, self.name, self.widget)

@@ -1,0 +1,22 @@
+site_name: White_Rectangle
+theme:
+  name: material
+  language: pt-BR
+  palette:
+    - scheme: slate
+      toggle:
+        icon: material/brightness-7
+        name: Mudar para modo claro
+    - scheme: default
+      toggle:
+        icon: material/brightness-4
+        name: Mudar para modo escuro
+  features:
+    - navigation.tabs
+    - content.code.copy
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg

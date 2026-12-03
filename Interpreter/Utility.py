@@ -1,15 +1,19 @@
 import flet as ft
 from White_Rectangle.Context import state
 
+
 class _Window():
     def __init__(self, name, height=600, width=400, mode="normal"):
         self.name = name
         self.height = height
         self.width = width
         self.mode = mode
+        self._page = None
+        self._root_column = None
 
         self.controles = []
-        self.elements = {}  # Dicionário local desta janela: {"nome_widget": objeto}
+        self.elements = {}
+        self.containers = {}
 
         if self not in state.windows:
             state.windows.append(self)
@@ -24,7 +28,7 @@ class _Window():
 
     def _render(self, page: ft.Page):
         self._page = page
-        
+
         page.title = self.name
         page.window.width = self.width
         page.window.height = self.height
@@ -37,5 +41,6 @@ class _Window():
         elif self.mode == "windowless":
             page.window.visible = False
 
-        # Embrulha os controles no SafeArea automaticamente
-        page.add(ft.SafeArea(content=ft.Column(controls=self.controles)))
+        # Embrulha os controles no SafeArea automaticamente usando a coluna raiz salva
+        self._root_column = ft.Column(controls=self.controles)
+        page.add(ft.SafeArea(content=self._root_column))
